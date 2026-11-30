@@ -5,3 +5,14 @@
 # https://translate.discourse.org/
 
 sv:
+  modal:
+    title: Infoga video
+    video_title: Lägg till videokällor
+    poster: Förhandsbild (valfri)
+    vtt_title: Undertexter (valfria)
+    vtt_help: "Kommaseparerat, i formatet: URL,etikett,språkkod"
+    insert: Infoga
+    cancel: Avbryt
+  source_not_video: "Fel: En av videokällornas webbadresser är ogiltig."
+  composer_title: Infoga video
+  simple_list_placeholder: Lägg till objekt…
